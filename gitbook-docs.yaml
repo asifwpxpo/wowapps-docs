@@ -1,20 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: WowApps
+  title: WowETA
   structure:
-    - type: section
-      key: section-3
-      title: WowBundles
-      path: wowbundles
-      description: ""
-      icon: boxes-stacked
+    - type: space
+      key: space-1
+      title: WowETA
+      path: woweta
       default: true
-      children:
-        - type: space
-          key: space-3
-          title: WowBundles
-          path: wowbundles
-          default: true
-          draft: true
-          content:
-            directory: ./wowbundle
+      content:
+        directory: ./woweta
