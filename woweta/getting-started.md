@@ -1,45 +1,60 @@
 # Getting Started
 
-Maya wants to add a delivery estimate to the Everyday Tote before setting up the rest of her bag shop. Its supplier needs **2–3 working days** to prepare an order, and the courier needs **7–12 working days**. Both initially work Monday–Friday.
+## WowETA Shopify App Installation:
 
-We’ll use that first product here. For the rest of her journey, including the Personalized Tote and Claire’s order from Australia, see [Maya’s Full Store Setup](choose-a-workflow.md).
+WowETA can be installed directly from the Shopify App Store or from your Shopify store admin dashboard.
 
-## Step 1: Install WowETA
+Here’s the TL;DR:
 
-Maya opens the [WowETA listing in the Shopify App Store](https://apps.shopify.com/estimated-delivery-date-eta), chooses her store and completes the installation. She then goes to **Shopify admin → Apps → WowETA**.
+1. Log in to your Shopify store dashboard
+2. Search for the WowETA App
+3. Select the App and review the details
+4. Click on Install
+5. Complete the installation from your Shopify Store Dashboard
+6. Upgrade/downgrade based on your requirements
 
-If you already have WowETA installed, start with the next step.
+## Installing the WowETA Shopify App
 
-## Step 2: Create the Everyday Tote rule
+Follow these steps to install an app directly from the Shopify App Store:
 
-Maya opens **ETA Delivery Rules → Add Delivery Rule**, enters **Everyday Tote** as the name, and chooses **Specific Products** to select that product.
+### Log in to the Shopify App Store
 
-She sets preparation to **From 2**, **To 3**, **Days**, and delivery to **From 7**, **To 12**, **Days**. She selects Monday–Friday for each stage.
+Visit [apps.shopify.com](https://apps.shopify.com) or go to your Shopify admin, click **Apps** in the left-hand menu.
 
-In **Message Design**, she writes:
+Furthermore, if you click on _**'Apps'**_ from your dashboard, you can either click on _**"All Recommended Apps"**_ or _**"App and Sales Channel Settings"**_. You can visit the Shopify App Store directly from both these settings.
 
-> Estimated delivery: {delivery_min_max}
+![WowETA App Store](.gitbook/assets/woweta-app-store.png)
 
-WowETA replaces **{delivery_min_max}** with the delivery date range. Maya saves the rule as **Draft** while she finishes the theme setup.
+### Find the WowETA App
 
-Use your own supplier’s times for your first rule. See [Create a Delivery Rule](eta-rules/create-rule.md) for the full steps.
+Browse categories or use the search bar to locate the WowETA app.
 
-## Step 3: Add the message to the product page
+Review the app’s description, ratings, and compatibility to ensure it suits your store’s needs.
 
-Maya goes to **Global Settings → Add Block**. In the theme editor, she opens the template used by the Everyday Tote and adds **WowETA Estimated Delivery** near the product details. She saves the theme.
+### Select the App
 
-If your theme needs a manual setup, follow [Product Page Placement](global-settings/product-placement.md).
+Click on the app’s listing to view its details, including features, pricing, and requirements.
 
-## Step 4: Turn on the rule and check it
+### Install the WowETA App on Your Shopify Store
 
-Maya checks that **App status** in Global Settings is **Enabled**. She returns to the rule, changes it to **Active** and saves.
+Since you’re logged in, you’ll find the “Install” button for the WowETA app (or any app you inspect more deeply).
 
-She opens the Everyday Tote on desktop and mobile. The dates should reflect both packing and courier time, and the message should be easy to read. She also opens the Personalized Tote to make sure it hasn’t picked up this first rule.
+If you click on “Install”, you’ll be taken to your dashboard.
 
-If anything needs adjusting, Maya returns the rule to Draft while she works.
+### Authorize the App
 
-## Next: Set up the second product
+You’ll be redirected to your Shopify admin dashboard to review the WowETA app’s permissions. Click **Install app** to grant access and complete the installation.
 
-The Personalized Tote needs **4–6 working days** of preparation. Maya creates a separate rule so customers don’t see the shorter preparation time for that bag.
+### Configure the App
 
-Continue with [Product Trigger](eta-rules/product-trigger.md#example-separate-suppliers-with-different-preparation-times), or follow the [full store setup](choose-a-workflow.md) through to the customer’s order email.
+After installation, WowETA will appear in your Shopify admin under **Apps**. Open it to customize settings or preferences to match your store’s requirements.
+
+_You can also go to ‘Apps > Apps and Sales Channels’ and find all your Shopify apps listed there. From here, you can choose to get support, view details of the WowETA app, and more._
+
+### App Subscription Upgrade
+
+To upgrade to the pro version of the app, you need to go to the “Pricing Plan” section of the app. From there, you can upgrade or downgrade based on your preference. Pricing will be adjusted accordingly based on your use.
+
+![WowETA Pricing Plan](.gitbook/assets/woweta-pricing-plan.png)
+
+You can get support for this Shopify app by emailing [support@wpxpo.com](mailto:support@wpxpo.com) directly or clicking on Resources > Get Support from the WowETA plugin dashboard.
