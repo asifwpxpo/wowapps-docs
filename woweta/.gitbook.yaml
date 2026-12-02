@@ -1,0 +1,13 @@
+root: ./
+structure:
+  readme: introduction.md
+  summary: SUMMARY.md
+
+# Keep the previous grouped routes available after migration.
+# The global-settings route was retrieved; other aliases follow the old SUMMARY groups.
+redirects:
+  configuration/global-settings: global-settings.md
+  configuration/eta-rules: eta-rules.md
+  configuration/delivery-country: delivery-country.md
+  configuration/translation: translation.md
+  performance/analytics: analytics.md
